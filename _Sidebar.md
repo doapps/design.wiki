@@ -1,5 +1,5 @@
 ### Componentes
-* [Android](https://github.com/doapps/software/wiki/Est%C3%A1ndar-para-realizar-commits)
+* [Android](https://github.com/doapps/design/wiki/Componentes-Android)
 * [iOS](https://github.com/doapps/software/wiki/API-Design-Guidelines)
 
 ### Capacitación
