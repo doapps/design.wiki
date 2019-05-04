@@ -1,6 +1,6 @@
 ### Componentes
 * [Android](https://github.com/doapps/design/wiki/Componentes-Android)
-* [iOS](https://github.com/doapps/software/wiki/API-Design-Guidelines)
+* [iOS](https://github.com/doapps/design/wiki/Componentes-iOS)
 
 ### Capacitación
 * [Inicio](https://github.com/doapps/software/wiki/Capacitación-inicio)
