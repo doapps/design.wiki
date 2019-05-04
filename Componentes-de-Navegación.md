@@ -1,5 +1,3 @@
-![top bar](https://www.itechart.com/media/images/skriny_dlia_stati-11.width-800.png)
-![bottom bar](https://www.itechart.com/media/images/skriny_dlia_stati-12.width-800.png)
 
 # Android
 ## Top App Bar(toolbar)
