@@ -1,4 +1,4 @@
-### Estándares
+### Componentes
 * [Git commits](https://github.com/doapps/software/wiki/Est%C3%A1ndar-para-realizar-commits)
 * [API Design Guidelines](https://github.com/doapps/software/wiki/API-Design-Guidelines)
 * [SQL Naming Convention](https://github.com/doapps/software/wiki/SQL-Naming-Convention)
