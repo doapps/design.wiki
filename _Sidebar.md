@@ -3,6 +3,7 @@
 * [Campo de ingreso de datos](https://github.com/doapps/design/wiki/Ingreso-de-datos)
 * [Cuadros de alertas/avisos](https://github.com/doapps/design/wiki/Cuadros-de-alertas)
 * [Cuadros inferiores de acciones](https://github.com/doapps/design/wiki/Dialogos-inferiores)
+* [Listas](https://github.com/doapps/design/wiki/Listas)
 
 
 ### Capacitación
