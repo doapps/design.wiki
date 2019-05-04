@@ -7,7 +7,7 @@
 * [Botones](https://github.com/doapps/design/wiki/Botones)
 
 
-### Capacitación
+### Guia de estilos
 * [Inicio](https://github.com/doapps/software/wiki/Capacitación-inicio)
 * [Git](https://github.com/doapps/software/wiki/Git-inicio)
 * [Conceptos básicos de un programador](https://github.com/doapps/software/wiki/Conceptos-básicos-de-un-programador-inicio
