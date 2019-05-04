@@ -1,7 +1,7 @@
 ### Componentes
 * [Navegación](https://github.com/doapps/design/wiki/Componentes-de-Navegaci%C3%B3n)
 * [Campo de ingreso de datos](https://github.com/doapps/design/wiki/Ingreso-de-datos)
-* [Cuadros de alertas/avisos](https://github.com/doapps/design/wiki/Dialogos-normales)
+* [Cuadros de alertas/avisos](https://github.com/doapps/design/wiki/Dialogos-principales)
 * [Cuadros inferiores de acciones](https://github.com/doapps/design/wiki/Dialogos-inferiores)
 
 
