@@ -46,8 +46,8 @@
 #### 1. Settings >  `Android`
 ![setting-android](https://gitlab.com/doapps/images/uploads/4b4ba07442938e210099000b7a3d3a14/setting-android.png)
 
-#### 2. [Settings](https://developer.apple.com/design/human-interface-guidelines/ios/app-architecture/settings/) >  `iOS`
-![setting-ios](http://docs.xojo.com/images/thumb/2/24/iOS_Segmented_Control.png/600px-iOS_Segmented_Control.png)
+#### 2. [Segmented Control](https://developer.apple.com/design/human-interface-guidelines/ios/controls/segmented-controls/) >  `iOS`
+![segmented-ios](https://gitlab.com/doapps/images/uploads/6f5a60e63cd99239c1735facbf858e8d/segmented-ios.png)
 
 
 
