@@ -1,5 +1,5 @@
 # Navegación superior
-1. ### Top App Bar `Android`
+1. ## Top App Bar `Android`
 ![top-app-bar](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F1ekbPWQqJ5sMNvJ0om7XelfzOhaWMaeyM%2Ftopappbars-howtouse-1.png)
 
 2. ## Navigation Bar `iOS`
