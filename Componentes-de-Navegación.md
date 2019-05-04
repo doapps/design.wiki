@@ -43,8 +43,8 @@
 
 # Navegación horizontal
 
-#### 1. Settings >  `Android`
-![setting-android](https://gitlab.com/doapps/images/uploads/4b4ba07442938e210099000b7a3d3a14/setting-android.png)
+#### 1. [Tabs](https://material.io/design/components/tabs.html#) >  `Android`
+![tabs-android](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F1uV0Rzc2Q2RzWEz9vguOME1SoCQofEmld%2Ftabs-usage-01.png)
 
 #### 2. [Segmented Control](https://developer.apple.com/design/human-interface-guidelines/ios/controls/segmented-controls/) >  `iOS`
 ![segmented-ios](https://gitlab.com/doapps/images/uploads/30da96d43360f2c1fddf5841063a2b21/segmented-ios.jpg)
