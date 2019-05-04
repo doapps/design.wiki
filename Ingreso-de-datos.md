@@ -12,9 +12,9 @@
 
 # Navegación inferior
 
-#### 1. Bottom Navigation >  `Android`
-![bottom-navigation-android](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F1h5m0BGM_LfXii-6hO4JisEM0bcWvG0Gl%2Fbottomnav-usage-1.png)
+#### 1. [Bottom Sheet](https://material.io/design/components/sheets-bottom.html#) >  `Android`
+![bottom-sheet-android](https://gitlab.com/doapps/images/uploads/fcf15dcfd6d4ef36abb142bd44e4abb6/bottom-sheet-android.png)
 
-#### 2. Tab Bar >  `iOS`
-![tab-bar-ios](https://gitlab.com/doapps/images/uploads/6095be28cb4c40c05cd64a0593a29513/tab-bar-ios.png)
+#### 2. Action Sheets >  `iOS`
+![action-sheet-ios](https://gitlab.com/doapps/images/uploads/8f680c8e79d4b922a578842c482bcc89/action-sheet-ios.png)
 
