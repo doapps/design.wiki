@@ -30,6 +30,18 @@
 
 ***
 
+# Navegación lateral y configuración
+
+#### 1. Settings >  `Android`
+![bottom-navigation-android](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F1h5m0BGM_LfXii-6hO4JisEM0bcWvG0Gl%2Fbottomnav-usage-1.png)
+
+#### 2. Settings >  `iOS`
+![setting-ios](https://gitlab.com/doapps/images/uploads/d7499ceb31156c24d1f2e156b3eb400d/setting-ios.jpg)
+
+
+
+***
+
 ## Links Referencias
 |                |iOS                          |Android                         |
 |----------------|-------------------------------|-----------------------------|
