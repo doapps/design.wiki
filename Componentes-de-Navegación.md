@@ -25,3 +25,12 @@
 #### 2. Tab Bar >  `iOS`
 ![tab-bar-ios](https://gitlab.com/doapps/images/uploads/6095be28cb4c40c05cd64a0593a29513/tab-bar-ios.png)
 
+
+***
+
+## Referencias
+|                |iOS                          |Android                         |
+|----------------|-------------------------------|-----------------------------|
+|Navegación superior|[Top App Bar](https://material.io/design/components/app-bars-top.html)            |[Top App Bar](https://material.io/design/components/app-bars-top.html)            |
+|Quotes          |`"Isn't this fun?"`            |"Isn't this fun?"            |
+|Dashes          |`-- is en-dash, --- is em-dash`|-- is en-dash, --- is em-dash|
