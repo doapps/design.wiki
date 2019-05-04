@@ -1,5 +1,6 @@
 ### Componentes
 * [Navegación](https://github.com/doapps/design/wiki/Componentes-de-Navegaci%C3%B3n)
+* [Ingreso de datos](https://github.com/doapps/design/wiki/Ingreso-de-datos)
 * [Android](https://github.com/doapps/design/wiki/Componentes-Android)
 * [iOS](https://github.com/doapps/design/wiki/Componentes-iOS)
 
