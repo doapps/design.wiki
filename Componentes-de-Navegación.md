@@ -1,3 +1,6 @@
+![](https://www.itechart.com/media/images/skriny_dlia_stati-11.width-800.png)
+![](https://www.itechart.com/media/images/skriny_dlia_stati-12.width-800.png)
+
 # Android
 ## Top App Bar(toolbar)
 ![top-app-bar](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F1ekbPWQqJ5sMNvJ0om7XelfzOhaWMaeyM%2Ftopappbars-howtouse-1.png)
