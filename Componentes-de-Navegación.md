@@ -1,8 +1,14 @@
 # Navegación superior
 
 1. #### Top App Bar >  `Android`
-> Markdown is a lightweight markup language, originally created by John Gruber and Aaron Swartz allowing people "to write using an easy-to-read, easy-to-write plain text format, then convert it to structurally valid XHTML (or HTML)".
+> Esto es para notas
+- Este componente puede convertirse en una barra de acción contextual (una barra con opciones, como cerrar ventana, eliminar, compartir, more options, etc)
+- Aquí es donde va el título de la ventana, que por defecto suele ir al costado del de ícono de navegación(el que suele ser el icono de menú o icono de flecha de retroceso) o también puede estar debajo de este ícono de navegación, pero siempre a lado izquierdo.
+- El color de fondo lo pones tú, de acuerdo a tu paleta de colores escogida.
+- En móvil, existen 2 tipos: regular y prominente. La de tipo ¨prominente¨ se usa cuando el título de tu vista es extensa(no cabe en una sola línea), en este tipo de barra se puede poner como fondo una imagen, pero tienes que asegurarte de que esta imagen sea fija, es decir que nunca se cambie, de que no dependa de algún otro factor que lo haga cambiar. Esto porque debemos de escoger una imagen que haga que nuestros iconos(que están encima) no se pierdan al visualizarlos.
 
+   
+   
 ![top-app-bar](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F1ekbPWQqJ5sMNvJ0om7XelfzOhaWMaeyM%2Ftopappbars-howtouse-1.png)
 
 2. #### Navigation Bar >  `iOS`
