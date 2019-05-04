@@ -1,5 +1,5 @@
 ### Componentes
-* [Navegación](https://github.com/doapps/design/wiki/Componentes-Android)
+* [Navegación](https://github.com/doapps/design/wiki/Componentes-de-Navegaci%C3%B3n)
 * [Android](https://github.com/doapps/design/wiki/Componentes-Android)
 * [iOS](https://github.com/doapps/design/wiki/Componentes-iOS)
 
