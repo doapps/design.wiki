@@ -1,11 +1,11 @@
 # Entrada de texto
 
-1. #### [Text fields](https://material.io/design/components/text-fields.html#) >  `Android`
+1. #### [Text field](https://material.io/design/components/text-fields.html#) >  `Android`
 
 ![textfields](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F18yMm6xV0NGhhK5TgYnrbAWWgFGZ-dIAx%2Ftextfields-intro.png)
 
-2. #### Navigation Bar >  `iOS`
-![navigation-bar](https://gitlab.com/doapps/images/uploads/83a6690374ae30c58a13b7c4aa824af0/navigation-bar-ios.png)
+2. #### [Text field](https://developer.apple.com/design/human-interface-guidelines/ios/controls/text-fields/) >  `iOS`
+![text-field-ios](https://gitlab.com/doapps/images/uploads/252f5a34b564a5b3e51a5e9fb51d1ec7/text-field-ios.png)
 
 
 ***
