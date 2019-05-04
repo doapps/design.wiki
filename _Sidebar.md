@@ -1,6 +1,6 @@
 ### Componentes
 * [Navegación](https://github.com/doapps/design/wiki/Componentes-de-Navegaci%C3%B3n)
-* [Ingreso de datos](https://github.com/doapps/design/wiki/Ingreso-de-datos)
+* [Campo de ingreso de datos](https://github.com/doapps/design/wiki/Ingreso-de-datos)
 * [Diálogos](https://github.com/doapps/design/wiki/Componentes-Android)
 
 ### Capacitación
