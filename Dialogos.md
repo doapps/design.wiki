@@ -1,3 +1,13 @@
+# Alertas
+
+#### 1. [Bottom Sheet](https://material.io/design/components/sheets-bottom.html#) >  `Android`
+![bottom-sheet-android](https://gitlab.com/doapps/images/uploads/fcf15dcfd6d4ef36abb142bd44e4abb6/bottom-sheet-android.png)
+
+#### 2. [Alerts](https://developer.apple.com/design/human-interface-guidelines/ios/views/alerts/) >  `iOS`
+![alert-ios](https://gitlab.com/doapps/images/uploads/af6d5c05fd149bbec9c6fa3350a15af6/alert-ios.png)
+
+***
+
 # Diálogos de acción
 
 #### 1. [Bottom Sheet](https://material.io/design/components/sheets-bottom.html#) >  `Android`
