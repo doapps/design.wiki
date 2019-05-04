@@ -4,6 +4,7 @@
 * [Cuadros de alertas/avisos](https://github.com/doapps/design/wiki/Cuadros-de-alertas)
 * [Cuadros inferiores de acciones](https://github.com/doapps/design/wiki/Dialogos-inferiores)
 * [Listas](https://github.com/doapps/design/wiki/Listas)
+* [Botones](https://github.com/doapps/design/wiki/Botones)
 
 
 ### Capacitación
