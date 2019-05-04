@@ -39,6 +39,17 @@
 ![setting-ios](https://gitlab.com/doapps/images/uploads/d7499ceb31156c24d1f2e156b3eb400d/setting-ios.jpg)
 
 
+***
+
+# Navegación horizontal
+
+#### 1. Settings >  `Android`
+![setting-android](https://gitlab.com/doapps/images/uploads/4b4ba07442938e210099000b7a3d3a14/setting-android.png)
+
+#### 2. [Settings](https://developer.apple.com/design/human-interface-guidelines/ios/app-architecture/settings/) >  `iOS`
+![setting-ios](http://docs.xojo.com/images/thumb/2/24/iOS_Segmented_Control.png/600px-iOS_Segmented_Control.png)
+
+
 
 ***
 
