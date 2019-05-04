@@ -1,10 +1,6 @@
 ### Componentes
-* [Git commits](https://github.com/doapps/software/wiki/Est%C3%A1ndar-para-realizar-commits)
-* [API Design Guidelines](https://github.com/doapps/software/wiki/API-Design-Guidelines)
-* [SQL Naming Convention](https://github.com/doapps/software/wiki/SQL-Naming-Convention)
-* [Repository Naming Convention](https://github.com/doapps/software/wiki/Repository-Naming-Convention)
-* [Boilerplates](https://github.com/doapps/software/wiki/Biolerplates)
-* [Credenciales Google](https://github.com/doapps/software/wiki/Credenciales-Google)
+* [Android](https://github.com/doapps/software/wiki/Est%C3%A1ndar-para-realizar-commits)
+* [iOS](https://github.com/doapps/software/wiki/API-Design-Guidelines)
 
 ### Capacitación
 * [Inicio](https://github.com/doapps/software/wiki/Capacitación-inicio)
