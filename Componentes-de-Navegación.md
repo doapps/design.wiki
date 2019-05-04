@@ -47,7 +47,7 @@
 ![setting-android](https://gitlab.com/doapps/images/uploads/4b4ba07442938e210099000b7a3d3a14/setting-android.png)
 
 #### 2. [Segmented Control](https://developer.apple.com/design/human-interface-guidelines/ios/controls/segmented-controls/) >  `iOS`
-![segmented-ios](https://gitlab.com/doapps/images/uploads/6f5a60e63cd99239c1735facbf858e8d/segmented-ios.png)
+![segmented-ios](https://gitlab.com/doapps/images/uploads/30da96d43360f2c1fddf5841063a2b21/segmented-ios.jpg)
 
 
 
