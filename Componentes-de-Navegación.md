@@ -1,7 +1,7 @@
 # Navegación superior
 
 1. #### [Top App Bar](https://material.io/design/components/app-bars-top.html) >  `Android`
-> Esto es para notas
+
 - Este componente puede convertirse en una barra de acción contextual (una barra con opciones, como cerrar ventana, eliminar, compartir, more options, etc)
 - Aquí es donde se suele poner el título de la ventana, el cual es opcional porque, por defecto suele ir al costado del ícono de navegación(el que suele ser el icono de menú o icono de flecha de retroceso) o también puede estar debajo (afuera de este componente), pero siempre a lado izquierdo.
 - El color de fondo lo pones tú, de acuerdo a tu paleta de colores escogida.
@@ -13,9 +13,10 @@
    
 ![top-app-bar](https://storage.googleapis.com/spec-host-backup/mio-design%2Fassets%2F1ekbPWQqJ5sMNvJ0om7XelfzOhaWMaeyM%2Ftopappbars-howtouse-1.png)
 
+
 2. #### Navigation Bar >  `iOS`
 ![navigation-bar](https://gitlab.com/doapps/images/uploads/83a6690374ae30c58a13b7c4aa824af0/navigation-bar-ios.png)
-
+- En un pantalla principal el titulo debe ir al centro de este componente, cuando ingresas a una pantalla secundaria, al costado de la flecha de retroceso deberá ir el nombre de la pantalla anterior o el texto "atrás"
 
 ***
 
