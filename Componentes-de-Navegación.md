@@ -58,5 +58,3 @@
 |                |iOS                          |Android                         |
 |----------------|-------------------------------|-----------------------------|
 |Navegación superior|[Top App Bar](https://material.io/design/components/app-bars-top.html)            |[Top App Bar](https://material.io/design/components/app-bars-top.html)            |
-|Navegación inferior          |`"Isn't this fun?"`            |"Isn't this fun?"            |
-|Dashes          |`-- is en-dash, --- is em-dash`|-- is en-dash, --- is em-dash|
